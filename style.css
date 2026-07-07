@@ -781,7 +781,7 @@ body {
 .text-correct { color: #55efc4; }
 
 /* ========== RESPONSIVE ========== */
-@media (max-width: 600px) {
+@media (max-width: 768px) {
     .card { padding: 28px 20px; border-radius: var(--radius-lg); }
     .hero-title { font-size: 1.7rem; }
     .question-text { font-size: 1.05rem; }
