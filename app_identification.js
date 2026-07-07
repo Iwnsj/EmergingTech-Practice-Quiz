@@ -108,7 +108,7 @@ function isAnswerCorrect(userText, correctAnswer) {
 
 // ---- Start Quiz ----
 function startQuiz() {
-    shuffledQuestions = shuffle(IDENTIFICATION_QUESTIONS).slice(0, 25);
+    shuffledQuestions = shuffle(IDENTIFICATION_QUESTIONS).slice(0, IDENTIFICATION_QUESTIONS.length);
     currentIndex = 0;
     score = 0;
     userAnswers = [];

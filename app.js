@@ -64,7 +64,7 @@ function showScreen(id) {
 
 // ---- Start Quiz ----
 function startQuiz() {
-    shuffledQuestions = shuffle(QUESTIONS).slice(0, 25);
+    shuffledQuestions = shuffle(QUESTIONS).slice(0, QUESTIONS.length);
     currentIndex = 0;
     score = 0;
     userAnswers = [];

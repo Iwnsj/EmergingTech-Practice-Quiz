@@ -2,7 +2,8 @@ Add-Type -AssemblyName System.IO.Compression.FileSystem
 
 $files = @(
     "c:\Users\Hans Valenino\Desktop\Emerging Tech Quiz\Lesson\Chapter 1.pptx",
-    "c:\Users\Hans Valenino\Desktop\Emerging Tech Quiz\Lesson\Chapter 2.pptx"
+    "c:\Users\Hans Valenino\Desktop\Emerging Tech Quiz\Lesson\Chapter 2.pptx",
+    "c:\Users\Hans Valenino\Desktop\Emerging Tech Quiz\Lesson\Chapter 3.pptx"
 )
 
 foreach ($Path in $files) {
