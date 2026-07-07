@@ -15,7 +15,7 @@
     <div class="bg-particles" id="bgParticles"></div>
 
     <div class="app-container">
-        <!-- ===== START SCREEN ===== -->
+        <!-- ===== HOME / HERO SCREEN ===== -->
         <section id="startScreen" class="screen active">
             <div class="card hero-card">
                 <div class="hero-badge">CpE 327</div>
@@ -31,107 +31,61 @@
                     <span class="chip chip-cognitive">🧠 Cognitive Science</span>
                 </div>
 
-                <div class="info-row">
-                    <div class="info-item">
-                        <span class="info-number" id="totalQuestionsInfo">50</span>
-                        <span class="info-label">Questions</span>
-                    </div>
-                </div>
+                <p class="hero-choose-label">Choose your quiz type</p>
 
-                <button id="startBtn" class="btn btn-primary btn-lg pulse-glow" onclick="startQuiz()">
-                    <span>Start Quiz</span>
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-                </button>
-            </div>
-        </section>
+                <div class="mode-cards">
+                    <!-- Multiple Choice Card -->
+                    <a href="multiple_choices.html" class="mode-card">
+                        <div class="mode-icon">📝</div>
+                        <div class="mode-info">
+                            <h3 class="mode-title">Multiple Choice</h3>
+                            <p class="mode-desc">Pick the correct answer from four options.</p>
+                        </div>
+                        <div class="mode-count"><span id="mcCount">0</span> Qs</div>
+                        <svg class="mode-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </a>
 
-        <!-- ===== QUIZ SCREEN ===== -->
-        <section id="quizScreen" class="screen">
-            <div class="quiz-header">
-                <div class="quiz-header-left">
-                    <span class="quiz-topic-badge" id="topicBadge">Topic</span>
-                    <span class="quiz-counter" id="questionCounter">1 / 50</span>
-                </div>
-                <div class="quiz-header-right">
-                    <div class="score-pill">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                        <span id="currentScore">0</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Progress bar -->
-            <div class="progress-track">
-                <div class="progress-fill" id="progressBar"></div>
-            </div>
-
-            <div class="card quiz-card">
-                <p class="question-number" id="questionLabel">Question 1</p>
-                <h2 class="question-text" id="questionText">Loading question...</h2>
-                <div class="options-grid" id="optionsContainer"></div>
-            </div>
-
-            <div class="quiz-footer">
-                <button class="btn btn-ghost" id="nextBtn" onclick="nextQuestion()" disabled>
-                    <span>Next</span>
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-                </button>
-            </div>
-        </section>
-
-        <!-- ===== RESULT SCREEN ===== -->
-        <section id="resultScreen" class="screen">
-            <div class="card result-card">
-                <div class="result-icon" id="resultIcon">🏆</div>
-                <h1 class="result-title" id="resultTitle">Excellent!</h1>
-                <p class="result-subtitle" id="resultSubtitle">You've mastered the material.</p>
-
-                <div class="result-score-ring">
-                    <svg viewBox="0 0 120 120" class="score-ring-svg">
-                        <circle cx="60" cy="60" r="52" class="ring-bg"/>
-                        <circle cx="60" cy="60" r="52" class="ring-fill" id="scoreRing"/>
-                    </svg>
-                    <div class="ring-label">
-                        <span class="ring-percent" id="scorePercent">0%</span>
-                        <span class="ring-sub">Score</span>
-                    </div>
-                </div>
-
-                <div class="result-stats">
-                    <div class="stat-card stat-correct">
-                        <span class="stat-value" id="statCorrect">0</span>
-                        <span class="stat-label">Correct</span>
-                    </div>
-                    <div class="stat-card stat-wrong">
-                        <span class="stat-value" id="statWrong">0</span>
-                        <span class="stat-label">Wrong</span>
-                    </div>
-                    <div class="stat-card stat-total">
-                        <span class="stat-value" id="statTotal">0</span>
-                        <span class="stat-label">Total</span>
-                    </div>
-                </div>
-
-                <!-- Review section -->
-                <div class="review-section" id="reviewSection">
-                    <button class="btn btn-outline review-toggle" onclick="toggleReview()">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/></svg>
-                        <span id="reviewToggleText">Show Review</span>
-                    </button>
-                    <div class="review-list" id="reviewList"></div>
-                </div>
-
-                <div class="result-actions">
-                    <button class="btn btn-primary btn-lg" onclick="restartQuiz()">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 1 3 6.36"/><path d="M3 21v-6h6"/></svg>
-                        <span>Retry Quiz</span>
-                    </button>
+                    <!-- Identification Card -->
+                    <a href="identification.html" class="mode-card">
+                        <div class="mode-icon">🔍</div>
+                        <div class="mode-info">
+                            <h3 class="mode-title">Identification</h3>
+                            <p class="mode-desc">Identify the term from its definition.</p>
+                        </div>
+                        <div class="mode-count"><span id="idCount">0</span> Qs</div>
+                        <svg class="mode-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </a>
                 </div>
             </div>
         </section>
     </div>
 
     <script src="questions.js"></script>
-    <script src="app.js"></script>
+    <script src="identification_questions.js"></script>
+    <script>
+        // ---- Particles ----
+        (function() {
+            const container = document.getElementById("bgParticles");
+            const colors = ["#6c5ce7","#a29bfe","#74b9ff","#00cec9","#fdcb6e","#fd79a8","#55efc4"];
+            for (let i = 0; i < 35; i++) {
+                const p = document.createElement("div");
+                p.classList.add("particle");
+                const size = Math.random() * 4 + 2;
+                p.style.width = size + "px";
+                p.style.height = size + "px";
+                p.style.left = Math.random() * 100 + "%";
+                p.style.background = colors[Math.floor(Math.random() * colors.length)];
+                p.style.animationDuration = (Math.random() * 15 + 10) + "s";
+                p.style.animationDelay = (Math.random() * 10) + "s";
+                container.appendChild(p);
+            }
+        })();
+
+        // ---- Update question counts ----
+        const mcCountEl = document.getElementById("mcCount");
+        const idCountEl = document.getElementById("idCount");
+        if (mcCountEl && typeof QUESTIONS !== 'undefined') mcCountEl.textContent = QUESTIONS.length;
+        if (idCountEl && typeof IDENTIFICATION_QUESTIONS !== 'undefined') idCountEl.textContent = IDENTIFICATION_QUESTIONS.length;
+    </script>
 </body>
 </html>

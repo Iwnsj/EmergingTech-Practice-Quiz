@@ -1,0 +1,525 @@
+--- Chapter 1 ---
+CpE 327
+Emerging Technologies in CPE
+ 
+Saint Mary’s University | Bayombong, Nueva Vizcaya |3700 Philippines
+Mid Year
+SCHOOL YEAR 2025 – 2026
+CpE 327
+ | 
+Emerging Technologies in CPE
+Learning Objectives
+After this lesson, students should be able to: 
+Explain Artificial Intelligence (AI) and Machine Learning (ML)
+Identify real-world AI applications
+Describe Quantum Computing and its working principles
+Compare classical and quantum computers
+Discuss engineering applications of AI and Quantum Computing
+Analyze future opportunities and challenges
+CpE 327 | Emerging Technologies in CPE
+What are Emerging Technologies?
+Emerging technologies are innovations that are currently developing or rapidly growing and are expected to significantly influence industries, society, and everyday life.
+CpE 327 | Emerging Technologies in CPE
+What are Emerging Technologies?
+Characteristics
+Rapid innovation
+High investment
+Wide industrial adoption
+Creates new jobs and industries
+Solves previously impossible problems
+CpE 327 | Emerging Technologies in CPE
+What are Emerging Technologies?
+Examples
+Artificial Intelligence
+Machine Learning
+Quantum Computing
+Internet of Things
+Blockchain
+Extended Reality
+CpE 327 | Emerging Technologies in CPE
+Cognitive Science
+CpE 327 | Emerging Technologies in CPE
+COGNITIVE SCIENCE
+An interdisciplinary study of how humans think, learn, remember, and make decisions.
+Fields involved:
+Psychology
+Neuroscience
+Computer Science
+Linguistics
+Philosophy
+Artificial Intelligence
+CpE 327 | Emerging Technologies in CPE
+Principles of Cognitive Science
+Human Cognitive Processes
+Perception
+Memory
+Attention
+Learning
+Reasoning
+Decision Making
+Problem Solving
+Language
+CpE 327 | Emerging Technologies in CPE
+Applications of Cognitive Science
+Examples
+Chatbots
+Virtual Assistants
+Brain-Computer Interfaces
+Adaptive Learning Systems
+Medical Diagnosis
+Human-Computer Interaction
+CpE 327 | Emerging Technologies in CPE
+Robotics
+CpE 327 | Emerging Technologies in CPE
+Robotics
+Robotics combines hardware and software to design intelligent machines capable of interacting with the physical world.
+CpE 327 | Emerging Technologies in CPE
+Robotics Components
+Input
+Camera
+Ultrasonic Sensor
+GPS
+Infrared
+Processing
+Arduino
+Raspberry Pi
+CpE 327 | Emerging Technologies in CPE
+Output
+Motors
+Robotic Arm
+Wheels
+Display
+Architecture of a Robot
+Environment
+↓
+Sensors
+↓
+Controller / Microcontroller
+↓
+Artificial Intelligence
+↓
+Actuators
+↓
+Movement / Output
+CpE 327 | Emerging Technologies in CPE
+Principles Used in Robotics
+Robots rely on:
+Sensors
+Feedback Control
+Embedded Systems
+Computer Vision
+Artificial Intelligence
+Motion Planning
+CpE 327 | Emerging Technologies in CPE
+Advantages and Disadvantages of Robotics
+Advantages
+High Accuracy
+Increased Productivity
+Improved Safety
+Continuous Operation
+Disadvantages
+High Cost
+Job Displacement
+Maintenance
+Ethical Concerns
+CpE 327 | Emerging Technologies in CPE
+ARTIFICIAL INTELLIGENCE
+CpE 327 | Emerging Technologies in CPE
+ARTIFICIAL INTELLIGENCE
+AI refers to machines capable of performing tasks requiring human intelligence.
+Examples
+Learning
+Planning
+Pattern Recognition
+Decision Making
+Language Processing
+CpE 327 | Emerging Technologies in CPE
+AI Architecture
+Typical AI Workflow
+Input Data
+↓
+Data Processing
+↓
+Machine Learning Model
+↓
+Prediction/Decision
+↓
+Feedback
+↓
+Model Improvement
+CpE 327 | Emerging Technologies in CPE
+Principles Behind AI
+AI is based on:
+Machine Learning
+Deep Learning
+Neural Networks
+Pattern Recognition
+Probability
+Optimization
+CpE 327 | Emerging Technologies in CPE
+Advantages of AI
+Automation
+Better Decision Making
+Faster Processing
+Improved Accuracy
+Predictive Analytics
+CpE 327 | Emerging Technologies in CPE
+Disadvantages of AI
+Privacy Issues
+Bias
+Security Risks
+Unemployment
+High Development Cost
+CpE 327 | Emerging Technologies in CPE
+Machine Learning
+Machine Learning is a subset of AI that allows computers to learn patterns from data without explicitly programming every rule.
+Supervised Learning
+Uses labeled data
+Unsupervised Learning
+Finds hidden patterns
+Reinforcement Learning
+Learns through rewards and penalties
+CpE 327 | Emerging Technologies in CPE
+AI Application
+Intelligent Assistants and Chatbots
+Examples
+ChatGPT
+Siri
+Google Assistant
+Alexa
+Microsoft Copilot
+CpE 327 | Emerging Technologies in CPE
+AI Application 
+Autonomous Vehicles
+Vehicles capable of driving with minimal or no human intervention.
+Sensors Used
+LiDAR
+Radar
+Cameras
+GPS
+Ultrasonic Sensors
+CpE 327 | Emerging Technologies in CPE
+AI Application 
+Predictive Maintenance
+Predictive maintenance uses AI to predict machine failures before they occur.
+Data Sources
+Temperature
+Pressure
+Vibration
+Motor Current
+Operating Hours
+CpE 327 | Emerging Technologies in CPE
+AI Application 
+AI Assists Doctors
+Analyze
+X-rays
+MRI
+CT Scan
+Blood Tests
+CpE 327 | Emerging Technologies in CPE
+
+AI Can Detect
+Cancer
+Pneumonia
+Diabetes
+Heart Disease
+Stroke Risk
+AI Application 
+Edge AI
+Edge AI performs AI processing directly on local devices instead of cloud servers.
+Examples
+Smartphones
+Smart Cameras
+Drones
+Robots
+IoT Devices
+Smart Cars
+CpE 327 | Emerging Technologies in CPE
+Challenges of Artificial Intelligence
+Technical Challenges
+Large datasets
+Expensive hardware
+Bias in training data
+Security
+Privacy
+High power consumption
+Explainability
+CpE 327 | Emerging Technologies in CPE
+Challenges of Artificial Intelligence
+Ethical Issues
+Job displacement
+Deepfakes
+Fake news
+Privacy concerns
+Algorithm bias
+CpE 327 | Emerging Technologies in CPE
+Quantum Computing
+CpE 327 | Emerging Technologies in CPE
+Introduction to Quantum Computing
+Quantum Computing uses principles of quantum mechanics to process information.
+Unlike classical computers,
+Quantum computers use qubits.
+CpE 327 | Emerging Technologies in CPE
+Introduction to Quantum Computing
+Classical Computer
+Bit
+0 or 1
+Quantum Computer
+Qubit
+0 and 1
+Both simultaneously
+CpE 327 | Emerging Technologies in CPE
+How Quantum Computing Works
+Core Principles
+Superposition
+One qubit represents multiple states simultaneously.
+Entanglement
+Two qubits become linked regardless of distance.
+Interference
+Enhances correct answers while canceling incorrect ones.
+CpE 327 | Emerging Technologies in CPE
+Quantum Computer Architecture
+Components
+Quantum Processor
+↓
+Control Electronics
+↓
+Cryogenic Cooling
+↓
+Quantum Algorithms
+↓
+Measurement System
+CpE 327 | Emerging Technologies in CPE
+Quantum Computing Applications
+Cryptography
+Breaking current encryption
+Developing Quantum-safe encryption
+Drug Discovery
+Protein simulation
+Chemical reactions
+New medicine development
+CpE 327 | Emerging Technologies in CPE
+Quantum Computing Applications
+Optimization Problems
+Delivery routes
+Scheduling
+Supply chain
+Traffic optimization
+Scientific Simulation
+Climate
+Materials
+Molecules
+Physics
+CpE 327 | Emerging Technologies in CPE
+AI vs Quantum Computing
+CpE 327 | Emerging Technologies in CPE
+Do you have any questions?
+
+CC101 | INTRODUCTION TO COMPUTING
+--- Chapter 2 ---
+CpE 327
+Emerging Technologies in CPE 
+Saint Mary’s University | Bayombong, Nueva Vizcaya |3700 Philippines
+Mid Year
+SCHOOL YEAR 2025 – 2026
+CpE 327 | Emerging Technologies in CPE
+Quantum Computing
+CpE 327 | Emerging Technologies in CPE
+Introduction to Quantum Computing
+Quantum Computing uses principles of quantum mechanics to process information.
+Unlike classical computers,
+Quantum computers use qubits.
+CpE 327 | Emerging Technologies in CPE
+Introduction to Quantum Computing
+Classical Computer
+Bit
+0 or 1
+Quantum Computer
+Qubit
+0 and 1
+Both simultaneously
+CpE 327 | Emerging Technologies in CPE
+How Quantum Computing Works
+Core Principles
+Superposition
+One qubit represents multiple states simultaneously.
+Entanglement
+Two qubits become linked regardless of distance.
+Interference
+Enhances correct answers while canceling incorrect ones.
+CpE 327 | Emerging Technologies in CPE
+Quantum Computer Architecture
+Components
+Quantum Processor
+↓
+Control Electronics
+↓
+Cryogenic Cooling
+↓
+Quantum Algorithms
+↓
+Measurement System
+CpE 327 | Emerging Technologies in CPE
+Quantum Computing Applications
+Cryptography
+Breaking current encryption
+Developing Quantum-safe encryption
+Drug Discovery
+Protein simulation
+Chemical reactions
+New medicine development
+CpE 327 | Emerging Technologies in CPE
+Quantum Computing Applications
+Optimization Problems
+Delivery routes
+Scheduling
+Supply chain
+Traffic optimization
+Scientific Simulation
+Climate
+Materials
+Molecules
+Physics
+CpE 327 | Emerging Technologies in CPE
+AI vs Quantum Computing
+CpE 327 | Emerging Technologies in CPE
+Internet of Things (IoT)
+CpE 327 | Emerging Technologies in CPE
+What is the Internet of Things (IoT)
+The Internet of Things (IoT) is a network of physical devices embedded with sensors, software, processors, and communication technologies that collect, exchange, and analyze data over the Internet.
+CpE 327 | Emerging Technologies in CPE
+What is the Internet of Things (IoT)
+Characteristics
+Connectivity
+Automation
+Real-time monitoring
+Data collection
+Remote control
+Intelligent decision-making
+CpE 327 | Emerging Technologies in CPE
+Examples
+Smart lights
+Smart thermostats
+Fitness trackers
+Smart vehicles
+Industrial sensors
+IoT Architecture
+Physical Devices (Sensors &amp; Actuators)
+↓
+Communication Network
+↓
+Cloud or Edge Platform
+↓
+Data Processing &amp; Analytics
+↓
+User Applications
+CpE 327 | Emerging Technologies in CPE
+What is the Internet of Things (IoT)
+Components
+Sensors
+Actuators
+Microcontrollers
+Communication protocols
+Cloud platforms
+Mobile and web applications
+CpE 327 | Emerging Technologies in CPE
+IoT Application: Smart Homes
+A Smart Home uses interconnected devices to automate and remotely control household systems.
+Examples
+Smart lighting
+Smart door locks
+Smart thermostats
+Smart security cameras
+Smart appliances
+Voice-controlled assistants
+CpE 327 | Emerging Technologies in CPE
+IoT Application: Smart Cities
+Smart Cities use IoT technologies to improve public services, infrastructure, transportation, and environmental sustainability.
+Applications
+Smart traffic management
+Intelligent street lighting
+Waste management
+Air quality monitoring
+Smart parking
+Public safety systems
+CpE 327 | Emerging Technologies in CPE
+IoT Application: Industrial Automation
+Industrial IoT (IIoT) connects machines, sensors, and industrial equipment to improve manufacturing efficiency.
+Applications
+Predictive maintenance
+Equipment monitoring
+Production automation
+Supply chain monitoring
+Quality control
+CpE 327 | Emerging Technologies in CPE
+IoT Application: Wearable Health Devices
+Examples 
+Smartwatches
+Fitness trackers
+Heart rate monitors
+Blood oxygen sensors
+Continuous glucose monitors
+CpE 327 | Emerging Technologies in CPE
+Challenges of IoT
+Technical Challenges
+Security vulnerabilities
+Privacy concerns
+Device interoperability
+Network reliability
+Power consumption
+Scalability
+CpE 327 | Emerging Technologies in CPE
+Challenges of IoT
+Technical Challenges
+Security vulnerabilities
+Privacy concerns
+Device interoperability
+Network reliability
+Power consumption
+Scalability
+CpE 327 | Emerging Technologies in CPE
+Edge Computing
+CpE 327 | Emerging Technologies in CPE
+Challenges of IoT
+Edge Computing is a computing model that processes data closer to where it is generated instead of sending all data to a centralized cloud server.
+Why Edge Computing?
+Traditional cloud computing introduces:
+Network delays
+Higher bandwidth usage
+Privacy concerns
+Edge Computing solves these problems by processing data locally.
+CpE 327 | Emerging Technologies in CPE
+Benefits of Edge Computing
+Reduced Latency
+Lower Bandwidth Usage
+Improved Privacy
+Fa
+ster Real-Time Decision-Making
+CpE 327 | Emerging Technologies in CPE
+Cloud Computing vs. Edge Computing
+CpE 327 | Emerging Technologies in CPE
+IoT and Edge Computing Integration
+Sensors
+↓
+Edge Device
+↓
+Local Processing
+↓
+Immediate Decision
+↓
+Cloud Storage (Optional)
+↓
+User Dashboard
+CpE 327 | Emerging Technologies in CPE
+Challenges of IoT
+Edge Computing is a computing model that processes data closer to where it is generated instead of sending all data to a centralized cloud server.
+Why Edge Computing?
+Traditional cloud computing introduces:
+Network delays
+Higher bandwidth usage
+Privacy concerns
+Edge Computing solves these problems by processing data locally.
+CpE 327 | Emerging Technologies in CPE
+Do you have any questions?
+
+CC101 | INTRODUCTION TO COMPUTING

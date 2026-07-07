@@ -1,5 +1,5 @@
 /* ========================================================
-   CpE 327 — Emerging Technologies Quiz  |  App Logic
+   CpE 327 — Multiple Choice Quiz  |  App Logic
    ======================================================== */
 
 // ---- State ----
@@ -7,7 +7,7 @@ let shuffledQuestions = [];
 let currentIndex = 0;
 let score = 0;
 let answered = false;
-let userAnswers = []; // track { questionIndex, selectedIndex, correct }
+let userAnswers = [];
 
 // ---- Topic colour map ----
 const TOPIC_COLORS = {
@@ -36,6 +36,7 @@ function shuffle(arr) {
 // ---- Init particles ----
 function initParticles() {
     const container = $("bgParticles");
+    if (!container) return;
     const colors = ["#6c5ce7","#a29bfe","#74b9ff","#00cec9","#fdcb6e","#fd79a8","#55efc4"];
     for (let i = 0; i < 35; i++) {
         const p = document.createElement("div");
@@ -56,15 +57,14 @@ function showScreen(id) {
     document.querySelectorAll(".screen").forEach(s => s.classList.remove("active"));
     const target = $(id);
     target.classList.add("active");
-    // Re-trigger animation
     target.style.animation = "none";
-    target.offsetHeight; // reflow
+    target.offsetHeight;
     target.style.animation = "";
 }
 
 // ---- Start Quiz ----
 function startQuiz() {
-    shuffledQuestions = shuffle(QUESTIONS);
+    shuffledQuestions = shuffle(QUESTIONS).slice(0, 25);
     currentIndex = 0;
     score = 0;
     userAnswers = [];
@@ -95,13 +95,12 @@ function renderQuestion() {
     // Question text
     $("questionText").textContent = q.question;
 
-    // Shuffle options but track original correct answer
-    const optionIndices = [0, 1, 2, 3];
-    const shuffledOptionIndices = shuffle(optionIndices);
-
     // Build options
     const container = $("optionsContainer");
     container.innerHTML = "";
+
+    const optionIndices = q.options.map((_, i) => i);
+    const shuffledOptionIndices = shuffle(optionIndices);
     const letters = ["A", "B", "C", "D"];
 
     shuffledOptionIndices.forEach((origIdx, displayIdx) => {
@@ -134,7 +133,6 @@ function selectOption(btn, origIdx) {
     } else {
         btn.classList.add("wrong");
         btn.innerHTML += crossIcon();
-        // Highlight correct
         document.querySelectorAll(".option-btn").forEach(b => {
             if (parseInt(b.dataset.origIndex) === correctIdx) {
                 b.classList.add("correct");
@@ -143,14 +141,12 @@ function selectOption(btn, origIdx) {
         });
     }
 
-    // Disable all options
     document.querySelectorAll(".option-btn").forEach(b => {
         if (!b.classList.contains("correct") && !b.classList.contains("wrong")) {
             b.classList.add("disabled");
         }
     });
 
-    // Save user answer
     userAnswers.push({
         questionIndex: currentIndex,
         selectedIndex: origIdx,
@@ -177,7 +173,6 @@ function showResults() {
     const wrong = total - score;
     const percent = Math.round((score / total) * 100);
 
-    // Title & icon
     let icon, title, subtitle;
     if (percent >= 90) {
         icon = "🏆"; title = "Outstanding!"; subtitle = "You've truly mastered the material.";
@@ -193,15 +188,13 @@ function showResults() {
     $("resultTitle").textContent = title;
     $("resultSubtitle").textContent = subtitle;
 
-    // Stats
     $("statCorrect").textContent = score;
     $("statWrong").textContent = wrong;
     $("statTotal").textContent = total;
 
-    // Percentage
     $("scorePercent").textContent = percent + "%";
 
-    // Add SVG gradient def for ring if not already there
+    // SVG gradient
     let svg = document.querySelector(".score-ring-svg");
     if (!svg.querySelector("defs")) {
         const defs = document.createElementNS("http://www.w3.org/2000/svg", "defs");
@@ -222,7 +215,7 @@ function showResults() {
 
     // Animate ring
     const ring = $("scoreRing");
-    const circumference = 2 * Math.PI * 52; // 326.73
+    const circumference = 2 * Math.PI * 52;
     ring.style.strokeDashoffset = circumference;
     requestAnimationFrame(() => {
         requestAnimationFrame(() => {
@@ -230,10 +223,8 @@ function showResults() {
         });
     });
 
-    // Build review list
     buildReview();
 
-    // Reset review toggle
     $("reviewList").classList.remove("open");
     $("reviewToggleText").textContent = "Show Review";
 
@@ -296,15 +287,12 @@ function crossIcon() {
 // ---- Keyboard shortcuts ----
 document.addEventListener("keydown", e => {
     if (e.key === "Enter") {
-        const startScreen = $("startScreen");
         const resultScreen = $("resultScreen");
-        if (startScreen.classList.contains("active")) { startQuiz(); return; }
-        if (resultScreen.classList.contains("active")) { restartQuiz(); return; }
-        if (!$("nextBtn").disabled) nextQuestion();
+        if (resultScreen && resultScreen.classList.contains("active")) { restartQuiz(); return; }
+        if ($("nextBtn") && !$("nextBtn").disabled) nextQuestion();
     }
-    // 1-4 or A-D to select options
     const quizScreen = $("quizScreen");
-    if (!quizScreen.classList.contains("active") || answered) return;
+    if (!quizScreen || !quizScreen.classList.contains("active") || answered) return;
     const keys = { "1": 0, "2": 1, "3": 2, "4": 3, "a": 0, "b": 1, "c": 2, "d": 3 };
     const idx = keys[e.key.toLowerCase()];
     if (idx !== undefined) {
@@ -313,8 +301,6 @@ document.addEventListener("keydown", e => {
     }
 });
 
-// ---- Update total count on start screen ----
-$("totalQuestionsInfo").textContent = QUESTIONS.length;
-
 // ---- Init ----
 initParticles();
+startQuiz();

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Identification Quiz for CpE 327 - Emerging Technologies in CPE.">
+    <title>Identification — CpE 327 Quiz</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated background particles -->
+    <div class="bg-particles" id="bgParticles"></div>
+
+    <div class="app-container">
+        <!-- ===== QUIZ SCREEN ===== -->
+        <section id="quizScreen" class="screen active">
+            <div class="quiz-header">
+                <div class="quiz-header-left">
+                    <a href="index.html" class="btn-back" title="Back to menu">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+                    </a>
+                    <span class="quiz-mode-badge">Identification</span>
+                    <span class="quiz-topic-badge" id="topicBadge">Topic</span>
+                    <span class="quiz-counter" id="questionCounter">1 / 50</span>
+                </div>
+                <div class="quiz-header-right">
+                    <div class="score-pill">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <span id="currentScore">0</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Progress bar -->
+            <div class="progress-track">
+                <div class="progress-fill" id="progressBar"></div>
+            </div>
+
+            <div class="card quiz-card">
+                <p class="question-number" id="questionLabel">Question 1</p>
+                <h2 class="question-text" id="questionText">Loading question...</h2>
+                <div class="options-grid" id="optionsContainer"></div>
+            </div>
+
+            <div class="quiz-footer">
+                <button class="btn btn-ghost" id="nextBtn" onclick="nextQuestion()" disabled>
+                    <span>Next</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </button>
+            </div>
+        </section>
+
+        <!-- ===== RESULT SCREEN ===== -->
+        <section id="resultScreen" class="screen">
+            <div class="card result-card">
+                <div class="result-icon" id="resultIcon">🏆</div>
+                <h1 class="result-title" id="resultTitle">Excellent!</h1>
+                <p class="result-subtitle" id="resultSubtitle">You've mastered the material.</p>
+
+                <div class="result-score-ring">
+                    <svg viewBox="0 0 120 120" class="score-ring-svg">
+                        <circle cx="60" cy="60" r="52" class="ring-bg"/>
+                        <circle cx="60" cy="60" r="52" class="ring-fill" id="scoreRing"/>
+                    </svg>
+                    <div class="ring-label">
+                        <span class="ring-percent" id="scorePercent">0%</span>
+                        <span class="ring-sub">Score</span>
+                    </div>
+                </div>
+
+                <div class="result-stats">
+                    <div class="stat-card stat-correct">
+                        <span class="stat-value" id="statCorrect">0</span>
+                        <span class="stat-label">Correct</span>
+                    </div>
+                    <div class="stat-card stat-wrong">
+                        <span class="stat-value" id="statWrong">0</span>
+                        <span class="stat-label">Wrong</span>
+                    </div>
+                    <div class="stat-card stat-total">
+                        <span class="stat-value" id="statTotal">0</span>
+                        <span class="stat-label">Total</span>
+                    </div>
+                </div>
+
+                <!-- Review section -->
+                <div class="review-section" id="reviewSection">
+                    <button class="btn btn-outline review-toggle" onclick="toggleReview()">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/></svg>
+                        <span id="reviewToggleText">Show Review</span>
+                    </button>
+                    <div class="review-list" id="reviewList"></div>
+                </div>
+
+                <div class="result-actions">
+                    <a href="index.html" class="btn btn-outline btn-lg">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+                        <span>Choose Another Quiz</span>
+                    </a>
+                    <button class="btn btn-primary btn-lg" onclick="restartQuiz()">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 1 3 6.36"/><path d="M3 21v-6h6"/></svg>
+                        <span>Retry Quiz</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="identification_questions.js"></script>
+    <script src="app_identification.js"></script>
+</body>
+</html>
